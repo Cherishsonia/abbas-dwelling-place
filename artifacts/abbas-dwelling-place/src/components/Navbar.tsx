@@ -3,8 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const navLinks = [
-  { name: "Home", href: "/" },
+const desktopNavLinks = [
   { name: "About", href: "/about" },
   { name: "Rebirth Institute", href: "/rebirth-institute" },
   { name: "Dwellers Discipleship", href: "/dwellers-discipleship" },
@@ -12,6 +11,11 @@ const navLinks = [
   { name: "Resources", href: "/resources" },
   { name: "Community", href: "/community" },
   { name: "Contact", href: "/contact" },
+];
+
+const mobileNavLinks = [
+  { name: "Home", href: "/" },
+  ...desktopNavLinks,
 ];
 
 export function Navbar() {
@@ -38,9 +42,9 @@ export function Navbar() {
         </Link>
         
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center space-x-6">
-          {navLinks.map((link) => (
-            <Link key={link.name} href={link.href} className={`text-sm hover:text-primary transition-colors uppercase tracking-widest ${location === link.href ? "text-primary font-medium" : "text-foreground/80"}`}>
+        <div className="hidden lg:flex items-center space-x-5 xl:space-x-6">
+          {desktopNavLinks.map((link) => (
+            <Link key={link.name} href={link.href} className={`text-xs xl:text-sm hover:text-primary transition-colors uppercase tracking-widest whitespace-nowrap ${location === link.href ? "text-primary font-medium" : "text-foreground/80"}`}>
               {link.name}
             </Link>
           ))}
@@ -62,7 +66,7 @@ export function Navbar() {
             className="absolute top-full left-0 w-full bg-[#050816] border-b border-[#D4AF37]/20 shadow-2xl py-8 flex flex-col items-center space-y-6 lg:hidden overflow-hidden"
           >
             <img src="/logo.jpeg" alt="Abba's Dwelling Place Logo" className="h-16 w-16 rounded-full object-cover mb-4" />
-            {navLinks.map((link) => (
+            {mobileNavLinks.map((link) => (
               <Link 
                 key={link.name} 
                 href={link.href} 
