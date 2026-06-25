@@ -11,6 +11,7 @@ import { EventsPage } from "./pages/EventsPage";
 import { ResourcesPage } from "./pages/ResourcesPage";
 import { CommunityPage } from "./pages/CommunityPage";
 import { ContactPage } from "./pages/ContactPage";
+import NotFound from "./pages/not-found";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           <Route path="/resources" component={ResourcesPage} />
           <Route path="/community" component={CommunityPage} />
           <Route path="/contact" component={ContactPage} />
+          <Route component={NotFound} />
         </Switch>
       </main>
       <Footer />

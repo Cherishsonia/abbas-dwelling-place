@@ -1,21 +1,29 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import React from "react";
+import { Link } from "wouter";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
-          </p>
-        </CardContent>
-      </Card>
+    <div className="min-h-screen flex flex-col items-center justify-center text-center px-6 bg-[#050816]">
+      <img
+        src="/logo.jpeg"
+        alt="Abba's Dwelling Place"
+        className="w-24 h-24 rounded-full object-cover mb-8 opacity-60"
+      />
+      <p className="text-[#D4AF37] font-bold tracking-widest uppercase text-sm mb-4">
+        404 — Page Not Found
+      </p>
+      <h1 className="text-5xl md:text-6xl font-serif font-bold text-white mb-6">
+        This path leads nowhere.
+      </h1>
+      <p className="text-xl text-white/60 font-light max-w-xl mb-10">
+        But every step toward the Father leads somewhere. Let's take you back home.
+      </p>
+      <Link
+        href="/"
+        className="inline-flex items-center justify-center px-10 py-5 text-lg font-bold text-[#050816] bg-gradient-to-r from-[#D4AF37] to-[#F5C542] rounded-full hover:scale-105 transition-transform duration-300 shadow-[0_0_30px_rgba(212,175,55,0.5)]"
+      >
+        Return Home
+      </Link>
     </div>
   );
 }

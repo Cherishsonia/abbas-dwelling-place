@@ -53,11 +53,24 @@ export function RebirthInstitutePage() {
         </div>
       </section>
 
-      <section className="py-24 text-center px-6">
-        <h2 className="font-serif italic text-3xl md:text-4xl text-[#D4AF37] max-w-4xl mx-auto drop-shadow-md mb-6">
-          "He has sent me to bind up the brokenhearted, to proclaim freedom for the captives and release from darkness for the prisoners."
-        </h2>
-        <p className="text-white tracking-widest uppercase font-semibold">Isaiah 61:1</p>
+      <section className="py-24 text-center px-6 bg-gradient-to-b from-[#080b1e] to-[#050816]">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-serif italic text-3xl md:text-4xl text-[#D4AF37] drop-shadow-md mb-6 leading-relaxed">
+            "He has sent me to bind up the brokenhearted, to proclaim freedom for the captives and release from darkness for the prisoners."
+          </h2>
+          <p className="text-white tracking-widest uppercase font-semibold mb-12">Isaiah 61:1</p>
+          <p className="text-xl text-white/70 font-light mb-10">
+            Ready to walk into that freedom? Your journey begins with one step.
+          </p>
+          <a
+            href="https://forms.gle/f7otdw9MuBkSAerv8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center px-10 py-5 text-xl font-bold text-[#050816] bg-gradient-to-r from-[#D4AF37] to-[#F5C542] rounded-full hover:scale-105 transition-transform duration-300 shadow-[0_0_30px_rgba(212,175,55,0.6)]"
+          >
+            Start Your Rebirth Journey <ArrowRight className="ml-2 w-6 h-6" />
+          </a>
+        </div>
       </section>
     </div>
   );
