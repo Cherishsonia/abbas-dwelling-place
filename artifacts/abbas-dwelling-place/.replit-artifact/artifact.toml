@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Abba's Dwelling Place"
+version = "1.0.0"
+id = "artifacts/abbas-dwelling-place"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25891
+
+[services.development]
+run = "pnpm --filter @workspace/abbas-dwelling-place run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/abbas-dwelling-place", "run", "build" ]
+publicDir = "artifacts/abbas-dwelling-place/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25891"
+BASE_PATH = "/"
