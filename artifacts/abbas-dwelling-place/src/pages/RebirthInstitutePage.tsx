@@ -32,8 +32,23 @@ export function RebirthInstitutePage() {
       </section>
 
       <section className="py-24 bg-[#080b1e]">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="container mx-auto px-6 max-w-6xl">
+          {/* Hero Image */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.9 }}
+            className="mb-16 rounded-3xl overflow-hidden shadow-[0_0_60px_rgba(106,27,154,0.4)] border border-[#6A1B9A]/30"
+          >
+            <img
+              src="/rebirth-butterfly.jpg"
+              alt="Transformation and Rebirth — a butterfly emerging into the light"
+              className="w-full h-72 md:h-[420px] object-cover object-center"
+            />
+          </motion.div>
+
+          <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white/[0.03] p-10 rounded-3xl border border-white/5 hover:border-[#6A1B9A]/50 transition-colors">
               <Heart className="w-12 h-12 text-[#6A1B9A] mb-6" />
               <h3 className="text-2xl font-serif font-bold text-white mb-4">Inner Healing</h3>

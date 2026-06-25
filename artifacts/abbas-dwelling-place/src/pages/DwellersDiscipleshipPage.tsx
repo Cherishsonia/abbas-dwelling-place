@@ -32,7 +32,22 @@ export function DwellersDiscipleshipPage() {
       </section>
 
       <section className="py-24 bg-[#080b1e]">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-6 max-w-6xl">
+          {/* Hero Image */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.9 }}
+            className="mb-16 rounded-3xl overflow-hidden shadow-[0_0_60px_rgba(212,175,55,0.3)] border border-[#D4AF37]/20"
+          >
+            <img
+              src="/discipleship-study.jpg"
+              alt="Believers gathered around the Word — Dwellers Discipleship"
+              className="w-full h-72 md:h-[420px] object-cover object-top"
+            />
+          </motion.div>
+
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
             <div className="bg-white/[0.03] p-8 rounded-3xl border border-white/5 hover:border-[#D4AF37]/50 transition-colors">
               <BookOpen className="w-10 h-10 text-[#D4AF37] mb-6" />

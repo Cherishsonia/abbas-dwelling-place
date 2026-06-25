@@ -22,6 +22,21 @@ export function CommunityPage() {
           </p>
         </motion.div>
 
+        {/* Community Image */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.9 }}
+          className="max-w-4xl mx-auto mb-16 rounded-3xl overflow-hidden shadow-[0_0_60px_rgba(212,175,55,0.25)] border border-[#D4AF37]/20"
+        >
+          <img
+            src="/community-gathering.jpg"
+            alt="The Abba's Dwelling Place community gathered in worship"
+            className="w-full h-72 md:h-[400px] object-cover object-top"
+          />
+        </motion.div>
+
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           <a 
             href="https://t.me/+ikUx5LEm6BU1ODI0" 

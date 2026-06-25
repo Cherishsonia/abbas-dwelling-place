@@ -1,0 +1,171 @@
+Build a premium, modern, fully responsive Christian ministry website called "Abba's Dwelling Place" with a luxurious black, gold, and deep purple theme. The website should feel like a blend of a ministry headquarters, discipleship hub, and spiritual transformation center.
+
+MINISTRY NAME:
+Abba's Dwelling Place
+
+TAGLINE:
+Raising a People of His Presence
+
+MISSION:
+To raise believers who live in intimacy with God, walk in spiritual maturity, and become carriers of His presence through discipleship, healing, prayer, and transformation.
+
+DESIGN REQUIREMENTS:
+
+- Premium luxury design
+- Black background
+- Gold accents and buttons
+- Deep purple glow effects
+- Elegant serif headings
+- Smooth animations and transitions
+- Mobile-first responsive design
+- Professional ministry branding
+- Sticky navigation
+- Hamburger menu on mobile
+- Floating WhatsApp button
+- Fast loading
+- SEO optimized
+
+LOGO:
+Use the uploaded Abba's Dwelling Place logo prominently throughout the website.
+
+HOMEPAGE HERO SECTION:
+Logo centered above headline.
+
+Headline:
+"Welcome Home to the Presence of God"
+
+Subheadline:
+"A place of encounter, healing, discipleship, and transformation where believers grow in intimacy with the Father and become carriers of His presence."
+
+Buttons:
+
+1. Explore Rebirth Institute
+2. Join Dwellers Discipleship
+
+ABOUT SECTION:
+Title:
+Who We Are
+
+Content:
+Abba's Dwelling Place is a ministry devoted to raising a people of God's presence through discipleship, spiritual formation, healing, prayer, and kingdom transformation.
+
+REBIRTH INSTITUTE SECTION:
+Subtitle:
+A Program of Abba's Dwelling Place
+
+Headline:
+Healing Hearts. Restoring Identity. Revealing Christ.
+
+Description:
+Rebirth Institute is a transformational healing and restoration program designed to help believers experience inner healing, freedom, identity restoration, and emotional wholeness through Christ.
+
+Scripture:
+Isaiah 61:1
+
+Features:
+
+- Inner Healing
+- Identity Restoration
+- Deliverance & Freedom
+- Emotional Wholeness
+- Christ-Centered Transformation
+
+Button:
+Start Your Rebirth Journey
+
+DWELLERS DISCIPLESHIP SECTION:
+Subtitle:
+A Community of Kingdom Carriers
+
+Headline:
+Rooted in His Presence. Established in His Word.
+
+Description:
+Dwellers Discipleship is a vibrant community committed to growing believers through prayer, Scripture, accountability, spiritual formation, and kingdom lifestyle training.
+
+Features:
+
+- Weekly Discipleship Teachings
+- Prayer Community
+- Bible Study Resources
+- Accountability
+- Kingdom Lifestyle Training
+
+Button:
+Join Dwellers Discipleship
+
+TESTIMONIES SECTION:
+Title:
+Lives Are Being Transformed
+
+Description:
+God is still writing testimonies.
+
+Add beautiful testimony cards and a call-to-action button.
+
+Button Text:
+Read Testimonies
+
+Link:
+https://t.me/dwellerstestimony
+
+NEWSLETTER SECTION:
+Title:
+Stay Connected
+
+Description:
+Receive devotionals, teachings, event updates, and ministry resources directly in your inbox.
+
+Button Text:
+Join Newsletter
+
+Link:
+https://forms.gle/eHHpxZjxUv2MjrZV7
+
+COMMUNITY SECTION:
+Create three feature cards:
+
+1. Telegram Community
+2. Testimony Channel
+3. Newsletter
+
+Each card should contain icons, descriptions, and action buttons.
+
+CONTACT SECTION:
+Include:
+
+- WhatsApp Contact Button
+- Telegram Contact Button
+- Newsletter Subscription Link
+
+FOOTER:
+Include:
+
+- Abba's Dwelling Place logo
+- Raising a People of His Presence
+- Quick links
+- Social links
+- Copyright notice
+
+EXTRA FEATURES:
+
+- Scroll animations
+- Fade-in effects
+- Hover effects
+- Scripture highlights
+- Elegant ministry aesthetics
+- Mobile responsiveness
+- Smooth page transitions
+- Professional ministry-grade user experience
+
+Create all pages and navigation links:
+
+- Home
+- About
+- Rebirth Institute
+- Dwellers Discipleship
+- Testimonies
+- Newsletter
+- Contact
+
+The final website should feel like a world-class Christian ministry platform focused on God's presence, discipleship, healing, transformation, and spiritual growth.
